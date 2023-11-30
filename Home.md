@@ -1,0 +1,4 @@
+Welcome to the Blackbird wiki!
+Here you will find information related to developing this project.
+
+To get started i would recommend heading over to 
