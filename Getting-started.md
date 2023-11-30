@@ -54,7 +54,7 @@ soketi start
 ```
 
 Now you have a fully working dev server:)
-consider heading over to important stuff
+consider heading over to project overview next
 
 
  
