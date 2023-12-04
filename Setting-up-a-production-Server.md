@@ -1,0 +1,66 @@
+When setting up a production server there are a few more steps then a dev environment.
+Here is a full guide on setting it up on a server.
+
+What you will need installed on your server
+- Mariadb / Mysql
+- Node lts (preferably 18)
+- npm
+- composer
+- nginx / apache (this guide covers nginx)
+- php-fpm (for handeling php requests
+
+
+1. Clone the repository in the nginx web directory
+```
+git clone https://github.com/GekkoJr/Blackbird
+```
+
+2. Install dependencies
+```
+composer install
+
+npm install
+
+npm install -g @soketi/soketi
+```
+
+3. Copy ".env example" to ".env"
+In the newly created .env set up your database credentials in the database section.
+change APP_ENV from local to production and set APP_DEBUG  to false
+Set the APP_URL to the url of your server, (example: APP_URL=https://gekko.net)
+
+4. Generate app key and migrate database 
+```
+# The key is necessary for laravel to work
+php artisan key:generate
+
+# creating database
+php artisan migrate
+
+```
+
+5. Make sure nginx is configured to use php-fpm
+Open your nginx config, by default there should be a section that is commented out with a php-fpm config
+Just un comment these lines.
+[A more in depth guide](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Nginx-PHP-FPM-config-example)
+
+
+6. Make sure your nginx config points towards /public/index.php
+There is a great example and explanation on the official laravel docs
+[https://laravel.com/docs/10.x/deployment#nginx](https://laravel.com/docs/10.x/deployment#nginx)
+
+7. Build the frontend 
+This has to be done every time you pull a new update from git
+```
+npm build
+```
+
+8. Make sure soketi dos not crash / stop working
+
+
+
+9.  (not strictly needed but should be done)
+change the credentials of soket, as it is not secure to use default credentials.
+To change these add the necessary variables to .env
+[a list of possible variables](https://docs.soketi.app/app-management/array-driver) 
+
