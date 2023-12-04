@@ -13,3 +13,6 @@ This project uses the following technologies
 
 
 To get started i would recommend heading over to [Getting started](https://github.com/GekkoJr/Blackbird/wiki/Getting-started)
+
+ // to the teachers evaluating this project
+I have docs on username and IPs of the server that is running this, just did not want them on git
