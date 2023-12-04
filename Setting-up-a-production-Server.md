@@ -65,6 +65,17 @@ change the credentials of soket, as it is not secure to use default credentials.
 To change these add the necessary variables to .env
 [a list of possible variables](https://docs.soketi.app/app-management/array-driver) 
 
+Nice to know
+If you need to update your application or do some maintenance you can run the command
+```
+php artisan down
+```
+This tells laravel to return a 503 instead of your page being unreachable
+when you are done just run 
+```
+php artisan up
+```
+to start serving your app again 
 
 Troubleshooting
 If this does not work at all try turning APP_DEBUG to true and follow the error messages.
