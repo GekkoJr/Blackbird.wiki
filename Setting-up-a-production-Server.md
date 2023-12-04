@@ -56,7 +56,8 @@ npm build
 ```
 
 8. Make sure soketi dos not crash / stop working
-
+Follow the steps in the official soketi documentation on setting up supervisor
+[configuring supervisor](https://docs.soketi.app/getting-started/installation/cli-installation#supervisor)
 
 
 9.  (not strictly needed but should be done)
