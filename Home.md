@@ -1,7 +1,9 @@
 Welcome to the Blackbird wiki!
 <br>
 Here you will find information related to developing this project.
-
+<br>
+This project follows laravels recommended practices and folder structure.
+<br> 
 This project uses the following technologies 
 
 
