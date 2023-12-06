@@ -20,3 +20,6 @@ app/models
 
 app/Http/Controllers
 - Controllers for managing data and views, here you will find files like ChatController which contains functions for interaction with chat.
+
+app/Events
+- events for broadcasting to connected clients
