@@ -82,8 +82,10 @@ If this does not work at all try turning APP_DEBUG to true and follow the error 
 
 If you get no errors and nothing loads it is likely that something in the nginx config is wrong and the web server is not pointing users towards /public/index.php
 
+
 If you  get a bad gateway error you most likely have configured php-fpm wrong. 
 
-If you are gettIf you get a bad gateway error you most likely have configured php-fpm wrong. ing a file system is read only error
+
+If you are getting a file system is read only error:
 This happens on some linux distros when php-fpm decides to put the entire /usr directory into read only, where nginx has its web files (only on some distros) To fix this find the settings for the php-fpm process and disable write protection.
 
