@@ -78,6 +78,7 @@ php artisan up
 to start serving your app again 
 
 ### Troubleshooting
+
 If this does not work at all try turning APP_DEBUG to true and follow the error messages.
 
 
