@@ -79,7 +79,7 @@ to start serving your app again
 
 ### Troubleshooting
 
-If the application does not work at all try turning APP_DEBUG to true and follow the error messages, here is a list of some common one.
+If the application does not work at all try turning APP_DEBUG to true and follow the error messages, here is a list of some common ones and their solutions. As always try to google if this does not work.
 
 
 If you get no errors and nothing loads it is likely that something in the nginx config is wrong and the web server is not pointing users towards /public/index.php
