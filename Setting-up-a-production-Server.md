@@ -52,7 +52,7 @@ There is a great example and explanation on the official laravel docs
 7. Build the frontend 
 This has to be done every time you pull a new update from git
 ```
-npm build
+npm run build
 ```
 
 8. Make sure soketi dos not crash / stop working
