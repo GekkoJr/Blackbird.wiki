@@ -36,3 +36,6 @@ message,
 created_at,
 }
 ```
+
+### Inifity scroll
+when the user is scrolling up and gets close to the top, we start to load new messages. this is done by sending a request to /message/get/{channel}/{skip}. skip is the amount of messages we have already loaded, and channel is the id of the current chat channel. If the user sends a message we run scrollToBottom() so they can read their message and other responses. The users is only autoscrolled down to the bottom when a new messages cones in if they are already at the botton
