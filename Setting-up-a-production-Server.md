@@ -77,8 +77,9 @@ php artisan up
 ```
 to start serving your app again 
 
-Troubleshooting
+### Troubleshooting
 If this does not work at all try turning APP_DEBUG to true and follow the error messages.
+
 
 If you get no errors and nothing loads it is likely that something in the nginx config is wrong and the web server is not pointing users towards /public/index.php
 
