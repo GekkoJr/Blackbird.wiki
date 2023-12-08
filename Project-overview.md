@@ -1,4 +1,4 @@
-This page is a brief overview of where code is located
+### Important folders / files
 
 resources/js
 - Contains all pages for displaying data (a view)
@@ -23,3 +23,16 @@ app/Http/Controllers
 
 app/Events
 - events for broadcasting to connected clients
+
+### Realtime communication 
+The realtime communication that Blackbird uses is powered by websockets. When a user sends a message the application sends a post request to /message/send this is handled by the ChatController where the send message function saves it to the database and dispatches the SendMessage event. This event is then broadcast. This broad cast is in the form of a websocket channel with the name ws.{channel_id}. When this reaches the user we update the array of messages and with the help of Vue reactivity this gets displayed to the user.
+
+A message that is sent via websockets looks like this 
+```
+{
+id,
+username,
+message,
+created_at,
+}
+```
