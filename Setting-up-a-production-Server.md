@@ -87,5 +87,7 @@ If you  get a bad gateway error you most likely have configured php-fpm wrong.
 
 
 If you are getting a file system is read only error:
+
+
 This happens on some linux distros when php-fpm decides to put the entire /usr directory into read only, where nginx has its web files (only on some distros) To fix this find the settings for the php-fpm process and disable write protection.
 
