@@ -8,7 +8,7 @@ This project uses the following technologies
 - <a href='https://laravel.com/'>Laravel as a backend</a>
 - <a href='https://vuejs.org/'>VueJs as the frontend</a>
 - <a href='https://inertiajs.com/'>Inertia js for communication between frontend and backend</a>
-- <a href='https://docs.soketi.app/'>Soketi (websockets)</a>
+- <a href='https://reverb.laravel.com/'>laravel reverb (websockets)</a>
 - Laravel echo for listening for websockets
 
 
