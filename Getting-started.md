@@ -25,9 +25,6 @@ npm install
 
 // Composer vendors 
 composer install
-
-// soketi 
-npm install -g @soketi/soketi
 ```
 
 3. Copy .env example to .env
@@ -50,7 +47,7 @@ npm run dev
 php artisan serve 
 
 // starting websockets server 
-soketi start
+php artisan reverb:start
 ```
 
 Now you have a fully working dev server:)
