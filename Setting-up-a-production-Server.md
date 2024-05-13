@@ -21,7 +21,6 @@ composer install
 
 npm install
 
-npm install -g @soketi/soketi
 ```
 
 3. Copy ".env example" to ".env"
@@ -55,15 +54,14 @@ This has to be done every time you pull a new update from git
 npm run build
 ```
 
-8. Make sure soketi dos not crash / stop working
-Follow the steps in the official soketi documentation on setting up supervisor
+8. Make sure reverb dos not crash / stop working
+the steps in the official soketi documentation on setting up supervisor, is quite good. just replace soketi start with reverb:start
 [configuring supervisor](https://docs.soketi.app/getting-started/installation/cli-installation#supervisor)
 
 
 9.  (not strictly needed but should be done)
-change the credentials of soket, as it is not secure to use default credentials.
-To change these add the necessary variables to .env
-[a list of possible variables](https://docs.soketi.app/app-management/array-driver) 
+change the credentials of reverb, as it is not secure to use default credentials.
+To change these just change the REVERB config in env
 
 Nice to know
 If you need to update your application or do some maintenance you can run the command
